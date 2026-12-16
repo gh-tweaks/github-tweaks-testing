@@ -1,0 +1,13 @@
+// fixture 20261216182754-n4xy
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 1
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 2
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 3
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 4
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 5
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 6
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 7
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 8
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 9
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 10
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 11
+// fixtures/ready-later-20261216182754-n4xy/pkg/calc_test.go line 12
